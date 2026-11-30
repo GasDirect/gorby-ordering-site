@@ -18,7 +18,7 @@
   ],
   "backend": {
     "type": "google-apps-script",
-    "appsScriptUrl": "",
+    "appsScriptUrl": "https://script.google.com/macros/s/AKfycbxfVSgnOyb4jxo4RxYy91bWPh0ktoHL782phE1gr49OxbBw5lC1cMPrTg0SGnQ9ta4E/exec",
     "timeoutMs": 20000
   }
 }

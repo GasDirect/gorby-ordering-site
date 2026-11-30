@@ -1,0 +1,24 @@
+{
+  "appName": "Gorby's Store Ordering",
+  "subtitle": "Sam's Club + Walmart + Aldi",
+  "recipientDisplay": "lpgorby@gmail.com",
+  "stores": [
+    {
+      "id": "gorby-negley",
+      "name": "Gorby's Negley"
+    },
+    {
+      "id": "gorby-east-palestine",
+      "name": "Gorby's East Palestine"
+    },
+    {
+      "id": "gorby-petersburg",
+      "name": "Gorby's Petersburg"
+    }
+  ],
+  "backend": {
+    "type": "google-apps-script",
+    "appsScriptUrl": "",
+    "timeoutMs": 20000
+  }
+}

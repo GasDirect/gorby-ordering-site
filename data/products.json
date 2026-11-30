@@ -1,5 +1,5 @@
 {
-  "version": "2026-11-30-gorby-sams-foodservice-supplies",
+  "version": "2026-11-30-gorby-sams-clorox-performance-bleach",
   "priceDisclaimer": "Prices are reference prices recorded on the dates shown in the catalog and may change.",
   "categories": [
     "Water",
@@ -8023,6 +8023,29 @@
       "image": "assets/products/sams/sams-172-franks-redhot-original-cayenne-pepper-hot-sauce.webp",
       "active": true,
       "displayOrder": 348
+    },
+    {
+      "id": "sams-173",
+      "retailer": "Sam's Club",
+      "retailerKey": "sams",
+      "category": "Cleaning supplies",
+      "sourceCategory": "Cleaning supplies",
+      "subcategory": "Bleach cleaners",
+      "brand": "Clorox",
+      "productName": "Clorox Performance Bleach",
+      "variety": "",
+      "packCount": "3 ct.",
+      "individualSize": "121 fl. oz.",
+      "productNumber": "",
+      "price": 18.98,
+      "priceDisplay": "$18.98",
+      "priceAsOf": "2026-11-30",
+      "priceNote": "363 fl. oz. total",
+      "sourceNote": "Sam's Club listing supplied 2026-11-30",
+      "availability": "",
+      "image": "https://i5.samsclubimages.com/asr/1c32eaef-8689-4c67-8580-38ab28e15db8.9d952506108ff53c2368b76f5c4c95dd.jpeg?odnHeight=576&odnWidth=576&odnBg=FFFFFF",
+      "active": true,
+      "displayOrder": 349
     }
   ]
 }

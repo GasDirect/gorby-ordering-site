@@ -1,4 +1,4 @@
-const VERSION = 'gorby-store-order-v7-2026-12-05-search3';
+const VERSION = 'gorby-store-order-v8-2026-12-05-energy-shots';
 const SHELL = [
   './', './index.html', './assets/styles.css?v=2026-10-08-cachefix1', './assets/search.js?v=gorby-2026-12-05-search3', './assets/app.js?v=gorby-2026-12-05-search3',
   './data/config.json', './data/products.json', './manifest.webmanifest',

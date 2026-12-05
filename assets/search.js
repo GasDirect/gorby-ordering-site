@@ -17,7 +17,16 @@
     [/\b7 up\b/g, '7up'],
     [/\bredbull\b/g, 'red bull'],
     [/\bbody armor\b/g, 'bodyarmor'],
-    [/\bpower aid\b/g, 'powerade']
+    [/\bpower aid\b/g, 'powerade'],
+    [/\bpower ade\b/g, 'powerade'],
+    [/\bmembers?\s+s?\s*mark\b/g, 'members mark'],
+    [/\bfrank\s*s\b/g, 'franks'],
+    [/\bred hot\b/g, 'redhot'],
+    [/\bde greaser\b/g, 'degreaser'],
+    [/\bgator ade\b/g, 'gatorade'],
+    [/\bcheezit\b/g, 'cheez it'],
+    [/\bchipsahoy\b/g, 'chips ahoy'],
+    [/\bn\s*joy\b/g, 'njoy']
   ];
 
   const cache = new WeakMap();
@@ -27,6 +36,8 @@
       .toLowerCase()
       .normalize('NFKD')
       .replace(/[\u0300-\u036f]/g, '')
+      .replace(/['\u2018\u2019]/g, '')
+      .replace(/,(?=\d{3}\b)/g, '')
       .replace(/(\d)\.(\d)/g, '$1p$2')
       .replace(/[^a-z0-9]+/g, ' ')
       .trim()
@@ -43,17 +54,30 @@
 
     // Separate quantity from unit size: 12-pack != 12-fl-oz.
     text = text
-      .replace(/\b(\d{1,4})\s*(?:packs?|pks?|counts?|ct)\b/g, ' package$1 ')
+      .replace(/\b(?:packs?|pks?|cases?|boxes?|counts?|ct)\s+(?:of\s+)?(\d{1,4})\b/g, ' package$1 ')
+      .replace(/\b(\d{1,4})\s*(?:packs?|pks?|counts?|cts?|cases?|boxes?|pcs?|pieces?)\b/g, ' package$1 ')
+      .replace(/\b(\d{1,4})\s*(bottles?|cans?|rolls?|bags?|jugs?|loaves|loaf|packets?)\b/g, ' package$1 $2 ')
+      .replace(/\b(\d+(?:p\d+)?)\s*(?:gallons?|gals?)\b/g, ' volume$1gal ')
+      .replace(/\b(\d+(?:p\d+)?)\s*(?:pounds?|lbs?)\b/g, ' volume$1lb ')
+      .replace(/\b(\d+(?:p\d+)?)\s*(?:grams?|g)\b/g, ' volume$1g ')
+      .replace(/\b(\d+(?:p\d+)?)\s*(?:milliliters?|millilitres?|ml)\b/g, ' volume$1ml ')
+      .replace(/\b(\d+(?:p\d+)?)\s*(?:quarts?|qts?)\b/g, ' volume$1qt ')
       .replace(/\b(\d+(?:p\d+)?)\s*(?:liters?|litres?|ltrs?|ltr|l)\b/g, ' volume$1l ')
       .replace(/\b(\d+(?:p\d+)?)\s*(?:fl\s*oz|fluid\s*ounces?|ounces?|oz)\b/g, ' volume$1oz ')
       .replace(/\bbottles?\b/g, ' bottle ')
-      .replace(/\bcans?\b/g, ' can ');
+      .replace(/\bcans?\b/g, ' can ')
+      .replace(/\brolls?\b/g, ' roll ')
+      .replace(/\bbags?\b/g, ' bag ')
+      .replace(/\bjugs?\b/g, ' jug ')
+      .replace(/\b(?:loaves|loaf)\b/g, ' loaf ')
+      .replace(/\bpackets?\b/g, ' packet ');
 
     return [...new Set(text.trim().split(/\s+/).filter(Boolean))];
   }
 
   function compile(query) {
-    const terms = tokens(query, true);
+    const raw = String(query == null ? '' : query).trim().toLowerCase();
+    const terms = /^(?:sams|walmart|aldi)-[a-z0-9_-]+$/.test(raw) ? [raw] : tokens(query, true);
     return { terms, normalized: normalize(query) };
   }
 
@@ -62,20 +86,24 @@
 
     const primary = new Set(tokens([
       product.productName, product.brand, product.variety
-    ].filter(Boolean).join(' '), false));
+    ].filter(Boolean).join(' '), true));
 
     // Only the actual Coke/Diet Coke brand gets this nickname.
     const brand = normalize(product.brand);
     if (brand === 'coca cola' || brand === 'diet coke') primary.add('coke');
 
     const secondary = new Set(tokens([
-      product.category, product.subcategory
-    ].filter(Boolean).join(' '), false).filter(term =>
+      product.category, product.subcategory, product.sourceCategory
+    ].filter(Boolean).join(' '), true).filter(term =>
       !/^package\d+$/.test(term) && !/^volume\d/.test(term)
     ));
 
-    const packages = new Set(tokens(product.packCount, false));
-    const sizes = new Set(tokens(product.individualSize, false));
+    const packages = new Set(tokens(String(product.packCount || '').replace(/,(?=\d{3}\b)/g, ''), true));
+    const sizes = new Set(tokens(product.individualSize, true));
+    // Recognize packaging type in catalog headings without treating size as a count.
+    for (const word of ['bottle','can','bag','jug','roll','loaf','packet']) {
+      if (primary.has(word) || secondary.has(word)) packages.add(word);
+    }
 
     // Allow bare numeric pack searches, while pack phrases remain strict.
     for (const term of packages) {
@@ -88,6 +116,7 @@
       packages,
       sizes,
       productNumber: String(product.productNumber || '').trim(),
+      catalogId: String(product.id || '').toLowerCase(),
       name: normalize(product.productName),
       brand,
       primaryWords: [...primary]
@@ -115,7 +144,7 @@
         rank += 6;
       } else if (item.packages.has(term) || item.sizes.has(term)) {
         rank += 3;
-      } else if (item.productNumber === term) {
+      } else if (item.productNumber === term || item.catalogId === term) {
         rank += 12;
       } else if (item.secondary.has(term)) {
         // Category/subcategory words can help general searches, but a Coke
@@ -146,10 +175,10 @@
     const words = new Map();
     for (const p of products) {
       if (p.active === false) continue;
-      for (const w of tokens(p.brand, false)) {
+      for (const w of tokens(p.brand, true)) {
         if (/^[a-z]{5,}$/.test(w)) words.set(w, { brand: true });
       }
-      for (const w of tokens([p.productName, p.variety].filter(Boolean).join(' '), false)) {
+      for (const w of tokens([p.productName, p.variety].filter(Boolean).join(' '), true)) {
         if (!/^[a-z]{6,}$/.test(w)) continue;
         if (!words.has(w)) words.set(w, { brand: false });
       }

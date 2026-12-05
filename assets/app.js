@@ -68,14 +68,20 @@
     el.searchInput.addEventListener('input', event => {
       state.search = event.target.value.trim();
       el.clearSearch.hidden = !state.search;
+      // A new text search starts across all retailers; filters remain usable
+      // afterward to narrow the current results.
+      state.retailer = 'all';
       state.category = 'all';
-      renderCatalog();
+      syncRetailerButtons();
       renderCategoryStrip();
+      renderCatalog();
     });
     el.clearSearch.addEventListener('click', () => {
       state.search = '';
       el.searchInput.value = '';
       el.clearSearch.hidden = true;
+      state.category = 'all';
+      renderCategoryStrip();
       renderCatalog();
       el.searchInput.focus();
     });
@@ -84,11 +90,7 @@
       if (!button) return;
       state.retailer = button.dataset.retailer;
       state.category = 'all';
-      [...el.retailerFilters.querySelectorAll('.segment')].forEach(b => {
-        const active = b === button;
-        b.classList.toggle('active', active);
-        b.setAttribute('aria-pressed', String(active));
-      });
+      syncRetailerButtons();
       renderCategoryStrip();
       renderCatalog();
     });
@@ -178,11 +180,13 @@
   }
 
   function filteredProducts(ignoreCategory = false) {
-    const eligible = state.catalog.filter(product =>
-      (state.retailer === 'all' || product.retailerKey === state.retailer) &&
-      (ignoreCategory || state.category === 'all' || product.category === state.category)
+    const retailerProducts = state.catalog.filter(product =>
+      state.retailer === 'all' || product.retailerKey === state.retailer
     );
-    const query = window.StoreCatalogSearch.resolve(state.search, eligible);
+    const eligible = retailerProducts.filter(product =>
+      ignoreCategory || state.category === 'all' || product.category === state.category
+    );
+    const query = window.StoreCatalogSearch.resolve(state.search, retailerProducts);
     if (!ignoreCategory) state.searchCorrection = query.correction || null;
     const matches = [];
     eligible.forEach((product, index) => {
@@ -618,13 +622,17 @@
     state.search = '';
     el.searchInput.value = '';
     el.clearSearch.hidden = true;
+    syncRetailerButtons();
+    renderCategoryStrip();
+    renderCatalog();
+  }
+
+  function syncRetailerButtons() {
     [...el.retailerFilters.querySelectorAll('.segment')].forEach(b => {
-      const active = b.dataset.retailer === 'all';
+      const active = b.dataset.retailer === state.retailer;
       b.classList.toggle('active', active);
       b.setAttribute('aria-pressed', String(active));
     });
-    renderCategoryStrip();
-    renderCatalog();
   }
 
   function groupBy(items, keyFn) {

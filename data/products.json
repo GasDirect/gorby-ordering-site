@@ -1,5 +1,5 @@
 {
-  "version": "2026-11-30-gorby-sams-clorox-performance-bleach",
+  "version": "2026-12-05-gorby-catalog-search-update",
   "priceDisclaimer": "Prices are reference prices recorded on the dates shown in the catalog and may change.",
   "categories": [
     "Water",
@@ -1903,7 +1903,7 @@
       "sourceNote": "",
       "availability": "",
       "image": "assets/products/walmart/walmart-005-ocean-spray-cranberry-juice-cocktail.webp",
-      "active": true,
+      "active": false,
       "displayOrder": 82
     },
     {
@@ -1926,7 +1926,7 @@
       "sourceNote": "",
       "availability": "",
       "image": "assets/products/walmart/walmart-006-ocean-spray-cranberry-juice-cocktail.webp",
-      "active": true,
+      "active": false,
       "displayOrder": 83
     },
     {
@@ -1949,7 +1949,7 @@
       "sourceNote": "",
       "availability": "",
       "image": "assets/products/walmart/walmart-007-ocean-spray-cran-apple-juice-drink.webp",
-      "active": true,
+      "active": false,
       "displayOrder": 84
     },
     {
@@ -1972,7 +1972,7 @@
       "sourceNote": "",
       "availability": "",
       "image": "assets/products/walmart/walmart-008-ocean-spray-cran-apple-juice-drink.webp",
-      "active": true,
+      "active": false,
       "displayOrder": 85
     },
     {
@@ -1995,7 +1995,7 @@
       "sourceNote": "",
       "availability": "",
       "image": "assets/products/walmart/walmart-009-ocean-spray-cran-grape-juice-drink.webp",
-      "active": true,
+      "active": false,
       "displayOrder": 86
     },
     {
@@ -2018,7 +2018,7 @@
       "sourceNote": "",
       "availability": "",
       "image": "assets/products/walmart/walmart-010-ocean-spray-cran-grape-juice-drink.webp",
-      "active": true,
+      "active": false,
       "displayOrder": 87
     },
     {
@@ -2041,7 +2041,7 @@
       "sourceNote": "",
       "availability": "",
       "image": "assets/products/walmart/walmart-011-ocean-spray-100-cranberry-juice-blend.webp",
-      "active": true,
+      "active": false,
       "displayOrder": 88
     },
     {
@@ -2064,7 +2064,7 @@
       "sourceNote": "",
       "availability": "",
       "image": "assets/products/walmart/walmart-012-ocean-spray-100-cranberry-juice-blend.webp",
-      "active": true,
+      "active": false,
       "displayOrder": 89
     },
     {
@@ -2087,7 +2087,7 @@
       "sourceNote": "",
       "availability": "",
       "image": "assets/products/walmart/walmart-013-ocean-spray-100-cranberry-cherry-juice-blend.webp",
-      "active": true,
+      "active": false,
       "displayOrder": 90
     },
     {
@@ -2432,7 +2432,7 @@
       "sourceNote": "",
       "availability": "",
       "image": "assets/products/walmart/walmart-023-cheez-it-original-crackers.webp",
-      "active": true,
+      "active": false,
       "displayOrder": 105
     },
     {
@@ -2455,7 +2455,7 @@
       "sourceNote": "",
       "availability": "",
       "image": "assets/products/walmart/walmart-024-cheez-it-extra-toasty-crackers.webp",
-      "active": true,
+      "active": false,
       "displayOrder": 106
     },
     {
@@ -2478,7 +2478,7 @@
       "sourceNote": "",
       "availability": "",
       "image": "assets/products/walmart/walmart-025-cheez-it-extra-cheesy-crackers.webp",
-      "active": true,
+      "active": false,
       "displayOrder": 107
     },
     {
@@ -2501,7 +2501,7 @@
       "sourceNote": "",
       "availability": "",
       "image": "assets/products/walmart/walmart-026-cheez-it-white-cheddar-crackers.webp",
-      "active": true,
+      "active": false,
       "displayOrder": 108
     },
     {
@@ -2524,7 +2524,7 @@
       "sourceNote": "",
       "availability": "",
       "image": "assets/products/walmart/walmart-027-cheez-it-black-pepper-cheddar-crackers.webp",
-      "active": true,
+      "active": false,
       "displayOrder": 109
     },
     {
@@ -2547,7 +2547,7 @@
       "sourceNote": "",
       "availability": "",
       "image": "assets/products/walmart/walmart-028-cheez-it-cheddar-jack-crackers.webp",
-      "active": true,
+      "active": false,
       "displayOrder": 110
     },
     {
@@ -2570,7 +2570,7 @@
       "sourceNote": "",
       "availability": "",
       "image": "assets/products/walmart/walmart-029-cheez-it-hot-and-spicy-crackers.webp",
-      "active": true,
+      "active": false,
       "displayOrder": 111
     },
     {
@@ -2616,7 +2616,7 @@
       "sourceNote": "",
       "availability": "",
       "image": "assets/products/walmart/walmart-031-oreo-chocolate-sandwich-cookies.webp",
-      "active": true,
+      "active": false,
       "displayOrder": 113
     },
     {
@@ -2639,7 +2639,7 @@
       "sourceNote": "",
       "availability": "",
       "image": "assets/products/walmart/walmart-032-oreo-chocolate-creme-chocolate-sandwich-cookies.webp",
-      "active": true,
+      "active": false,
       "displayOrder": 114
     },
     {
@@ -2662,7 +2662,7 @@
       "sourceNote": "",
       "availability": "",
       "image": "assets/products/walmart/walmart-033-oreo-golden-sandwich-cookies.webp",
-      "active": true,
+      "active": false,
       "displayOrder": 115
     },
     {
@@ -2685,7 +2685,7 @@
       "sourceNote": "",
       "availability": "",
       "image": "assets/products/walmart/walmart-034-chips-ahoy-chewy-fudgy-chocolate-chip-cookies.webp",
-      "active": true,
+      "active": false,
       "displayOrder": 116
     },
     {
@@ -2708,7 +2708,7 @@
       "sourceNote": "",
       "availability": "",
       "image": "assets/products/walmart/walmart-035-chips-ahoy-reeses-peanut-butter-cup-chocolate-chip-cookies.webp",
-      "active": true,
+      "active": false,
       "displayOrder": 117
     },
     {
@@ -2731,7 +2731,7 @@
       "sourceNote": "Walmart listing supplied 2026-10-30",
       "availability": "",
       "image": "assets/products/walmart/walmart-036-chips-ahoy-chewy-red-velvet-cookies.webp",
-      "active": true,
+      "active": false,
       "displayOrder": 118
     },
     {
@@ -2754,7 +2754,7 @@
       "sourceNote": "",
       "availability": "",
       "image": "assets/products/walmart/walmart-037-chips-ahoy-hersheys-fudgy-milk-chocolate-chip-cookies.webp",
-      "active": true,
+      "active": false,
       "displayOrder": 119
     },
     {
@@ -2777,7 +2777,7 @@
       "sourceNote": "",
       "availability": "",
       "image": "assets/products/walmart/walmart-038-chips-ahoy-original-chocolate-chip-cookies.webp",
-      "active": true,
+      "active": false,
       "displayOrder": 120
     },
     {
@@ -2800,7 +2800,7 @@
       "sourceNote": "",
       "availability": "",
       "image": "assets/products/walmart/walmart-039-chips-ahoy-chunky-fudgy-chocolate-chip-cookies.webp",
-      "active": true,
+      "active": false,
       "displayOrder": 121
     },
     {
@@ -3030,7 +3030,7 @@
       "sourceNote": "",
       "availability": "",
       "image": "assets/products/sams/sams-082-nickles-split-top-wheat-bread.webp",
-      "active": true,
+      "active": false,
       "displayOrder": 131
     },
     {
@@ -3053,7 +3053,7 @@
       "sourceNote": "",
       "availability": "",
       "image": "assets/products/walmart/walmart-040-nickles-split-top-wheat-bread.webp",
-      "active": true,
+      "active": false,
       "displayOrder": 132
     },
     {
@@ -6112,7 +6112,7 @@
       "sourceNote": "Walmart listing supplied 2026-10-30",
       "availability": "",
       "image": "assets/products/walmart/walmart-129-keebler-coconut-dreams.jpg",
-      "active": true,
+      "active": false,
       "displayOrder": 265
     },
     {
@@ -6135,7 +6135,7 @@
       "sourceNote": "Walmart listing supplied 2026-10-30",
       "availability": "",
       "image": "assets/products/walmart/walmart-130-chips-ahoy-original-chocolate-chip-cookies.jpg",
-      "active": true,
+      "active": false,
       "displayOrder": 266
     },
     {
@@ -6158,7 +6158,7 @@
       "sourceNote": "Walmart listing supplied 2026-10-30",
       "availability": "",
       "image": "assets/products/walmart/walmart-131-keebler-fudge-stripes-original.jpg",
-      "active": true,
+      "active": false,
       "displayOrder": 267
     },
     {
@@ -6181,7 +6181,7 @@
       "sourceNote": "Walmart listing supplied 2026-10-30",
       "availability": "",
       "image": "assets/products/walmart/walmart-132-chips-ahoy-chewy-fudgy-chocolate-chip-cookies.jpg",
-      "active": true,
+      "active": false,
       "displayOrder": 268
     },
     {
@@ -6204,7 +6204,7 @@
       "sourceNote": "Walmart listing supplied 2026-10-30",
       "availability": "",
       "image": "assets/products/walmart/walmart-133-keebler-e-l-fudge-double-stuffed-elfwich-cookies.jpg",
-      "active": true,
+      "active": false,
       "displayOrder": 269
     },
     {
@@ -6227,7 +6227,7 @@
       "sourceNote": "Walmart listing supplied 2026-10-30",
       "availability": "",
       "image": "assets/products/walmart/walmart-134-chips-ahoy-chunky-fudgy-chocolate-chip-cookies.jpg",
-      "active": true,
+      "active": false,
       "displayOrder": 270
     },
     {
@@ -6250,7 +6250,7 @@
       "sourceNote": "Walmart listing supplied 2026-10-30",
       "availability": "",
       "image": "assets/products/walmart/walmart-135-keebler-vienna-fingers.jpg",
-      "active": true,
+      "active": false,
       "displayOrder": 271
     },
     {
@@ -6273,7 +6273,7 @@
       "sourceNote": "Walmart listing supplied 2026-10-30",
       "availability": "",
       "image": "assets/products/walmart/walmart-136-keebler-fudge-mint-delights.jpg",
-      "active": true,
+      "active": false,
       "displayOrder": 272
     },
     {
@@ -6296,7 +6296,7 @@
       "sourceNote": "Walmart listing supplied 2026-10-30",
       "availability": "",
       "image": "assets/products/walmart/walmart-137-keebler-sandies-pecan-cookies.jpg",
-      "active": true,
+      "active": false,
       "displayOrder": 273
     },
     {
@@ -6319,7 +6319,7 @@
       "sourceNote": "Walmart listing supplied 2026-10-30",
       "availability": "",
       "image": "assets/products/walmart/walmart-138-keebler-chips-deluxe-cookies-made-with-m-and-ms.jpg",
-      "active": true,
+      "active": false,
       "displayOrder": 274
     },
     {
@@ -6342,7 +6342,7 @@
       "sourceNote": "Walmart listing supplied 2026-10-30",
       "availability": "",
       "image": "assets/products/walmart/walmart-139-chips-ahoy-crunchy-candy-blasts-fudgy-chocolate-chip-cookies.jpg",
-      "active": true,
+      "active": false,
       "displayOrder": 275
     },
     {
@@ -6365,7 +6365,7 @@
       "sourceNote": "Walmart listing supplied 2026-10-30",
       "availability": "",
       "image": "assets/products/walmart/walmart-140-keebler-soft-baked-chips-deluxe-chocolate-cookies.jpg",
-      "active": true,
+      "active": false,
       "displayOrder": 276
     },
     {
@@ -6388,7 +6388,7 @@
       "sourceNote": "Walmart listing supplied 2026-10-30",
       "availability": "",
       "image": "assets/products/walmart/walmart-141-keebler-e-l-fudge-elfwich-cookies.jpg",
-      "active": true,
+      "active": false,
       "displayOrder": 277
     },
     {
@@ -6411,7 +6411,7 @@
       "sourceNote": "Walmart listing supplied 2026-10-30",
       "availability": "",
       "image": "assets/products/walmart/walmart-142-keebler-sandies-shortbread-cookies.jpg",
-      "active": true,
+      "active": false,
       "displayOrder": 278
     },
     {
@@ -6434,7 +6434,7 @@
       "sourceNote": "Walmart listing supplied 2026-10-30",
       "availability": "",
       "image": "assets/products/walmart/walmart-143-keebler-chips-deluxe-chips-and-chunks-cookies.jpg",
-      "active": true,
+      "active": false,
       "displayOrder": 279
     },
     {
@@ -6457,7 +6457,7 @@
       "sourceNote": "Walmart listing supplied 2026-10-30",
       "availability": "",
       "image": "assets/products/walmart/walmart-144-keebler-chips-deluxe-brownie-soft-baked-cookies.jpg",
-      "active": true,
+      "active": false,
       "displayOrder": 280
     },
     {
@@ -6480,7 +6480,7 @@
       "sourceNote": "Walmart listing supplied 2026-10-30",
       "availability": "",
       "image": "assets/products/walmart/walmart-145-keebler-chips-deluxe-crunch-cookies.jpg",
-      "active": true,
+      "active": false,
       "displayOrder": 281
     },
     {
@@ -6503,7 +6503,7 @@
       "sourceNote": "Walmart listing supplied 2026-10-30",
       "availability": "",
       "image": "assets/products/walmart/walmart-146-chips-ahoy-chewy-cookies-with-reese-s-peanut-butter-cups.jpg",
-      "active": true,
+      "active": false,
       "displayOrder": 282
     },
     {
@@ -6526,7 +6526,7 @@
       "sourceNote": "Walmart listing supplied 2026-10-30",
       "availability": "",
       "image": "assets/products/walmart/walmart-147-chips-ahoy-chewy-hershey-s-cookies-n-creme-cookies.jpg",
-      "active": true,
+      "active": false,
       "displayOrder": 283
     },
     {
@@ -6549,7 +6549,7 @@
       "sourceNote": "Walmart listing supplied 2026-10-30",
       "availability": "",
       "image": "assets/products/walmart/walmart-148-chips-ahoy-chewy-cinnamon-bun-cookies.jpg",
-      "active": true,
+      "active": false,
       "displayOrder": 284
     },
     {
@@ -6572,7 +6572,7 @@
       "sourceNote": "Walmart listing supplied 2026-10-30",
       "availability": "",
       "image": "assets/products/walmart/walmart-149-chips-ahoy-hershey-s-fudgy-milk-chocolate-chip-cookies.jpg",
-      "active": true,
+      "active": false,
       "displayOrder": 285
     },
     {
@@ -6595,7 +6595,7 @@
       "sourceNote": "Walmart listing supplied 2026-10-30",
       "availability": "",
       "image": "assets/products/walmart/walmart-150-oreo-chocolate-sandwich-cookies.jpg",
-      "active": true,
+      "active": false,
       "displayOrder": 286
     },
     {
@@ -6618,7 +6618,7 @@
       "sourceNote": "Walmart listing supplied 2026-10-30",
       "availability": "",
       "image": "assets/products/walmart/walmart-151-oreo-double-stuf-chocolate-sandwich-cookies.jpg",
-      "active": true,
+      "active": false,
       "displayOrder": 287
     },
     {
@@ -6641,7 +6641,7 @@
       "sourceNote": "Walmart listing supplied 2026-10-30",
       "availability": "",
       "image": "assets/products/walmart/walmart-152-oreo-golden-sandwich-cookies.jpg",
-      "active": true,
+      "active": false,
       "displayOrder": 288
     },
     {
@@ -6664,7 +6664,7 @@
       "sourceNote": "Walmart listing supplied 2026-10-30",
       "availability": "",
       "image": "assets/products/walmart/walmart-153-oreo-thins-chocolate-sandwich-cookies.jpg",
-      "active": true,
+      "active": false,
       "displayOrder": 289
     },
     {
@@ -6687,7 +6687,7 @@
       "sourceNote": "Walmart listing supplied 2026-10-30",
       "availability": "",
       "image": "assets/products/walmart/walmart-154-oreo-double-stuf-golden-sandwich-cookies.jpg",
-      "active": true,
+      "active": false,
       "displayOrder": 290
     },
     {
@@ -6710,7 +6710,7 @@
       "sourceNote": "Walmart listing supplied 2026-10-30",
       "availability": "",
       "image": "assets/products/walmart/walmart-155-oreo-thins-mint-creme-chocolate-sandwich-cookies.jpg",
-      "active": true,
+      "active": false,
       "displayOrder": 291
     },
     {

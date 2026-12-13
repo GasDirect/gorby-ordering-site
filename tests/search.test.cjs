@@ -3,7 +3,11 @@
 const test = require('node:test');
 const assert = require('node:assert/strict');
 const search = require('../assets/search.js');
-const products = require('../data/products.json').products.filter(p => p.active !== false);
+// Search semantics use a fixture independent of changing procurement flags.
+// These copies are not the employee-facing catalog.
+const catalog = require('../data/products.json').products;
+const products = catalog.map(p => ({ ...p, active: true }));
+const activeProducts = catalog.filter(p => p.active !== false);
 
 function find(query) {
   const compiled = search.resolve(query, products);
@@ -106,4 +110,16 @@ test('Ambiguous misspellings are left alone', () => {
 test('Words outside the actual catalog are never guessed from a dictionary', () => {
   assert.equal(search.resolve('qwertyuiop', products).correction, undefined);
   assert.equal(find('qwertyuiop').length, 0);
+});
+
+// The real catalog must exclude every inactive product, even on exact ID searches.
+test('Employee search respects real catalog activation flags', () => {
+  for (const p of catalog.filter(p => p.active === false)) {
+    const q = search.resolve(p.id, activeProducts);
+    assert.ok(!activeProducts.some(item => item.id === p.id && search.score(item, q) > 0));
+  }
+  const approved = ['sams-033','sams-034','sams-035','sams-036','sams-038','sams-039','sams-040','sams-041','sams-042','sams-044','sams-045','sams-046','sams-047','sams-048','sams-050','sams-051','sams-054','sams-146','sams-147','sams-012','sams-013'];
+  for (const id of approved) assert.ok(activeProducts.some(p => p.id === id && search.score(p, search.compile(id)) > 0));
+  assert.ok(!activeProducts.some(p => p.brand === 'Monster' && p.retailerKey === 'walmart'));
+  assert.ok(!activeProducts.some(p => ['sams-052','sams-053','sams-037','sams-043','sams-049','sams-064','sams-065'].includes(p.id)));
 });

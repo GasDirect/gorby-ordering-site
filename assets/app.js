@@ -20,6 +20,8 @@
     cart: {},
     employee: { storeId: '', customStore: '', name: '', notes: '' },
     submitting: false,
+    checkingCatalog: false,
+    removedNotice: '',
     requestId: null,
     submitTimer: null,
     startedAt: 0
@@ -44,6 +46,8 @@
       const payload = await productsResponse.json();
       state.catalog = payload.products.filter(p => p.active !== false);
       state.categories = payload.categories || [];
+      const removed = pruneInactiveCart();
+      if (removed.length) state.removedNotice = `${removed.length} unavailable product(s) were removed from your saved order. Please review your selections.`;
       hydrateConfig();
       renderAll();
       registerServiceWorker();
@@ -58,7 +62,7 @@
     [
       'appTitle','appSubtitle','searchInput','clearSearch','retailerFilters','categoryStrip','resultCount','filterSummary','resetFilters',
       'catalogContent','cartButton','cartSummary','cartBadge','drawerBackdrop','orderDrawer','closeDrawer','storeSelect','customStoreField',
-      'customStore','employeeName','generalNotes','websiteField','emptyOrder','reviewGroups','clearOrder','submissionStatus','sendHelp',
+      'customStore','employeeName','generalNotes','websiteField','emptyOrder','reviewGroups','reviewEstimate','clearOrder','submissionStatus','sendHelp',
       'sendOrder','successModal','successMessage','newRequest','infoButton','infoModal','closeInfo','submissionFrame',
       'submissionForm','submissionPayload'
     ].forEach(id => el[id] = document.getElementById(id));
@@ -320,6 +324,7 @@
   }
 
   function addToCart(id) {
+    if (!state.catalog.some(p => p.id === id && p.active !== false)) return;
     const wasEmpty = !Object.keys(state.cart).length;
     if (!state.cart[id]) state.cart[id] = { quantity: 1, note: '', noteOpen: false };
     if (wasEmpty) markOrderStarted();
@@ -329,6 +334,7 @@
   }
 
   function changeQuantity(id, delta) {
+    if (!state.catalog.some(p => p.id === id && p.active !== false)) return;
     const item = state.cart[id];
     if (!item) return;
     const next = Math.max(0, Math.min(999, Number(item.quantity || 1) + delta));
@@ -357,8 +363,28 @@
     localStorage.setItem(STORAGE.cart, JSON.stringify(state.cart));
   }
 
+  function pruneInactiveCart() {
+    const allowed = new Set(state.catalog.filter(p => p.active !== false).map(p => p.id));
+    const removed = Object.keys(state.cart).filter(id => !allowed.has(id));
+    if (removed.length) {
+      removed.forEach(id => delete state.cart[id]);
+      persistCart();
+      if (!Object.keys(state.cart).length) { state.startedAt = 0; localStorage.removeItem(STORAGE.startedAt); }
+    }
+    return removed;
+  }
+
+  function estimateOrder(items) {
+    let cents = 0, unpriced = 0;
+    for (const {product,cart} of items) {
+      if (typeof product.price !== 'number' || !Number.isFinite(product.price) || product.price < 0) unpriced++;
+      else cents += Math.round(product.price * 100) * Number(cart.quantity);
+    }
+    return { cents, unpriced };
+  }
+
   function renderCartSummary() {
-    const entries = Object.values(state.cart);
+    const entries = selectedProducts().map(item => item.cart);
     const products = entries.length;
     const units = entries.reduce((sum, item) => sum + Number(item.quantity || 0), 0);
     el.cartBadge.textContent = String(products);
@@ -367,6 +393,7 @@
 
   function openDrawer() {
     renderReview();
+    if (state.removedNotice) { showStatus(state.removedNotice, 'info'); state.removedNotice = ''; }
     el.drawerBackdrop.hidden = false;
     el.orderDrawer.hidden = false;
     document.body.style.overflow = 'hidden';
@@ -384,7 +411,10 @@
     const selected = selectedProducts();
     el.emptyOrder.hidden = selected.length > 0;
     el.clearOrder.hidden = selected.length === 0;
-    el.sendOrder.disabled = state.submitting || selected.length === 0;
+    el.sendOrder.disabled = state.submitting || state.checkingCatalog || selected.length === 0;
+    const estimate = estimateOrder(selected);
+    el.reviewEstimate.hidden = !selected.length;
+    el.reviewEstimate.textContent = `Estimated pack total (before tax): $${(estimate.cents / 100).toFixed(2)}${estimate.unpriced ? ` + ${estimate.unpriced} unpriced item(s)` : ''}`;
     if (!selected.length) {
       el.reviewGroups.innerHTML = '';
       return;
@@ -408,7 +438,7 @@
       ${image}
       <div>
         <p class="review-name">${escapeHtml(p.productName)}</p>
-        <div class="review-meta">${escapeHtml([p.packCount,p.individualSize].filter(Boolean).join(' · '))}</div>
+        <div class="review-meta">${escapeHtml([p.packCount,p.individualSize].filter(Boolean).join(' · '))}${typeof p.price === 'number' && Number.isFinite(p.price) ? ` · $${p.price.toFixed(2)} per pack` : ' · Verify price'}</div>
         <div class="review-actions">
           <button class="qty-button" type="button" data-review-action="decrease" data-id="${p.id}" aria-label="Decrease quantity">−</button>
           <span class="qty-value">${item.cart.quantity}</span>
@@ -437,7 +467,7 @@
   }
 
   function selectedProducts() {
-    const productMap = new Map(state.catalog.map(p => [p.id, p]));
+    const productMap = new Map(state.catalog.filter(p => p.active !== false).map(p => [p.id, p]));
     return Object.entries(state.cart)
       .map(([id, cart]) => ({ product: productMap.get(id), cart }))
       .filter(item => item.product && Number(item.cart.quantity) > 0)
@@ -527,14 +557,42 @@
     };
   }
 
-  function submitOrder() {
-    if (state.submitting || !validateOrder()) return;
+  async function refreshCatalogForOrder() {
+    const previous = new Map(selectedProducts().map(({product,cart}) => [product.id, JSON.stringify([product.price,product.packCount,product.individualSize,cart.quantity])]));
+    const response = await fetch(`./data/products.json?orderCheck=${Date.now()}`, {cache:'no-store'});
+    if (!response.ok) throw new Error('Could not verify the latest catalog.');
+    const payload = await response.json();
+    if (!Array.isArray(payload.products) || !Array.isArray(payload.categories)) throw new Error('Invalid catalog response.');
+    state.catalog = payload.products.filter(p => p.active !== false);
+    state.categories = payload.categories;
+    const removed = pruneInactiveCart();
+    const current = selectedProducts();
+    const changed = current.length !== previous.size || current.some(({product,cart}) => previous.get(product.id) !== JSON.stringify([product.price,product.packCount,product.individualSize,cart.quantity]));
+    renderAll(); renderReview();
+    return {removed, changed};
+  }
+
+  async function submitOrder() {
+    if (state.submitting || state.checkingCatalog || !validateOrder()) return;
     const backendUrl = state.config.backend?.appsScriptUrl || '';
     if (!/^https:\/\/script\.google\.com\/.+\/exec(?:\?.*)?$/.test(backendUrl)) {
       showStatus('Email submission is not configured yet. Deploy backend/Code.gs as a Google Apps Script web app, then paste its /exec URL into data/config.json. Your selections are saved.', 'info');
       return;
     }
 
+    state.checkingCatalog = true;
+    el.sendOrder.disabled = true;
+    el.sendOrder.textContent = 'Checking catalog…';
+    showStatus('Checking current products and prices…', 'info');
+    let latest;
+    try { latest = await refreshCatalogForOrder(); }
+    catch (error) { showStatus('Could not verify the latest catalog. Reconnect and try again. Your remaining selections are saved.', 'error'); return; }
+    finally { state.checkingCatalog = false; el.sendOrder.disabled = !selectedProducts().length; el.sendOrder.textContent = 'Send Order Request'; }
+    if (latest.removed.length || latest.changed) {
+      showStatus(`${latest.removed.length ? `${latest.removed.length} unavailable product(s) removed. ` : ''}${latest.changed ? 'Product prices or selections changed. ' : ''}Review the updated order before sending again.`, 'info');
+      return;
+    }
+    if (!validateOrder()) return;
     const payload = buildPayload();
     state.requestId = payload.requestId;
     state.submitting = true;

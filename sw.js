@@ -1,6 +1,6 @@
-const VERSION = 'gorby-store-order-v8-2026-12-05-energy-shots';
+const VERSION = 'gorby-store-order-v9-2026-12-13-beverage1';
 const SHELL = [
-  './', './index.html', './assets/styles.css?v=2026-10-08-cachefix1', './assets/search.js?v=gorby-2026-12-05-search3', './assets/app.js?v=gorby-2026-12-05-search3',
+  './', './index.html', './assets/styles.css?v=2026-10-08-cachefix1', './assets/search.js?v=gorby-2026-12-05-search3', './assets/app.js?v=gorby-2026-12-13-beverage1',
   './data/config.json', './data/products.json', './manifest.webmanifest',
   './assets/icons/icon-192.png', './assets/icons/icon-512.png'
 ];
@@ -17,6 +17,11 @@ self.addEventListener('fetch', event => {
   if (event.request.method !== 'GET') return;
   const url = new URL(event.request.url);
   if (url.origin !== location.origin) return;
+  // Order checks are network-only, never cached or served offline.
+  if (url.pathname.endsWith('/data/products.json') && url.searchParams.has('orderCheck')) {
+    event.respondWith(fetch(event.request, {cache:'no-store'}));
+    return;
+  }
 
   const isProductImage = url.pathname.includes('/assets/products/');
   const shouldRefresh = event.request.mode === 'navigate' ||

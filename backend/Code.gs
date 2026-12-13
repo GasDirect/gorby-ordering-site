@@ -41,12 +41,14 @@ function doPost(e) {
     const cache = CacheService.getScriptCache();
     enforceRateLimit(cache, clean(payload.clientId, 120));
 
+    const catalogMap = loadCatalogMap();
+    validateCatalogItems(payload, catalogMap);
     const duplicateKey = 'dup:' + hashOrder(payload);
     if (cache.get(duplicateKey)) {
       return callback({ source: 'store-order-backend', ok: true, duplicate: true, requestId: requestId });
     }
 
-    const mail = buildEmail(payload);
+    const mail = buildEmail(payload, catalogMap);
     const message = {
       to: RECIPIENT,
       subject: mail.subject,
@@ -122,7 +124,21 @@ function hashOrder(p) {
   return digest(JSON.stringify(normalized));
 }
 
-function buildEmail(p) {
+function validateCatalogItems(p, catalogMap) {
+  const seen = new Set();
+  p.items = p.items.map(item => {
+    const id = clean(item.id, 80);
+    const product = Object.prototype.hasOwnProperty.call(catalogMap, id) ? catalogMap[id] : null;
+    if (!product || product.active === false) throw new Error('A selected product is no longer available for ordering. Refresh the website and review your order.');
+    if (seen.has(id)) throw new Error('Duplicate selected product. Refresh the website and review your order.');
+    seen.add(id);
+    const canonical = { id: id, quantity: Number(item.quantity), note: clean(item.note, 300) };
+    ['retailer','category','productName','brand','variety','packCount','individualSize','productNumber'].forEach(key => canonical[key] = product[key] || '');
+    return canonical;
+  });
+}
+
+function buildEmail(p, catalogMap) {
   const store = clean(p.store, 100);
   const employee = clean(p.employeeName, 100);
   const notes = clean(p.generalNotes, 1000);
@@ -134,7 +150,7 @@ function buildEmail(p) {
 
   // Image URLs are never trusted from the employee browser. They are resolved
   // from the server-fetched catalog using each selected product's catalog ID.
-  const imageData = prepareInlineImages(p.items);
+  const imageData = prepareInlineImages(p.items, catalogMap);
 
   const grouped = groupItems(p.items);
   const htmlSections = [];
@@ -205,12 +221,11 @@ function buildEmail(p) {
  * A failure to load a catalog or image never blocks the order email. The row
  * simply falls back to the "No image" tile.
  */
-function prepareInlineImages(items) {
+function prepareInlineImages(items, catalogMap) {
   const result = { cidById: {}, inlineImages: {} };
 
-  let catalogMap;
   try {
-    catalogMap = loadCatalogMap();
+    catalogMap = catalogMap || loadCatalogMap();
   } catch (error) {
     console.warn('Catalog image lookup failed: ' + error);
     return result;
@@ -296,7 +311,7 @@ function prepareInlineImages(items) {
 }
 
 function loadCatalogMap() {
-  const response = UrlFetchApp.fetch(CATALOG_URL, {
+  const response = UrlFetchApp.fetch(CATALOG_URL + '?orderCheck=' + Date.now(), {
     method: 'get',
     followRedirects: true,
     muteHttpExceptions: true,
@@ -316,7 +331,7 @@ function loadCatalogMap() {
     throw new Error('Catalog response was invalid.');
   }
 
-  const map = {};
+  const map = Object.create(null);
   payload.products.forEach(product => {
     const id = String(product && product.id || '').trim();
     if (id) map[id] = product;

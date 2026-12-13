@@ -1,5 +1,5 @@
 {
-  "version": "2026-12-13-gorby-sams-catering-tray",
+  "version": "2026-12-13-gorby-beverage-supplier-policy",
   "priceDisclaimer": "Prices are reference prices recorded on the dates shown in the catalog and may change.",
   "categories": [
     "Water",
@@ -288,9 +288,9 @@
       "productNumber": "13601968859",
       "price": 15.18,
       "priceDisplay": "$15.18",
-      "priceAsOf": "2026-09-21",
+      "priceAsOf": "2026-12-13",
       "priceNote": "",
-      "sourceNote": "",
+      "sourceNote": "Management-verified case price, Dec 13, 2026. 700 mL bottle format.",
       "availability": "",
       "image": "assets/products/sams/sams-012-smartwater-vapor-distilled-water.webp",
       "active": true,
@@ -311,9 +311,9 @@
       "productNumber": "",
       "price": 17.98,
       "priceDisplay": "$17.98",
-      "priceAsOf": "2026-09-21",
+      "priceAsOf": "2026-12-13",
       "priceNote": "",
-      "sourceNote": "",
+      "sourceNote": "Management-verified case price, Dec 13, 2026.",
       "availability": "",
       "image": "assets/products/sams/sams-013-smartwater-vapor-distilled-water.webp",
       "active": true,
@@ -517,9 +517,9 @@
       "individualSize": "16.9 fl. oz.",
       "productNumber": "15098707355",
       "price": 15.98,
-      "priceDisplay": "$15.98 sale",
+      "priceDisplay": "$15.98 (historical)",
       "priceAsOf": "2026-09-21",
-      "priceNote": "Was $17.78 | Sale ends Oct 4, 2026",
+      "priceNote": "Historical promotional price; current supplier price not verified.",
       "sourceNote": "",
       "availability": "",
       "image": "assets/products/sams/sams-022-coca-cola-original.webp",
@@ -540,9 +540,9 @@
       "individualSize": "16.9 fl. oz.",
       "productNumber": "13880017072",
       "price": 15.98,
-      "priceDisplay": "$15.98 sale",
+      "priceDisplay": "$15.98 (historical)",
       "priceAsOf": "2026-09-21",
-      "priceNote": "Was $17.78 | Sale ends Oct 4, 2026",
+      "priceNote": "Historical promotional price; current supplier price not verified.",
       "sourceNote": "",
       "availability": "",
       "image": "assets/products/sams/sams-023-coca-cola-zero-sugar.webp",
@@ -563,9 +563,9 @@
       "individualSize": "16.9 fl. oz.",
       "productNumber": "15057651643",
       "price": 15.98,
-      "priceDisplay": "$15.98 sale",
+      "priceDisplay": "$15.98 (historical)",
       "priceAsOf": "2026-09-21",
-      "priceNote": "Was $22.14 | Sale ends Oct 4, 2026",
+      "priceNote": "Historical promotional price; current supplier price not verified.",
       "sourceNote": "",
       "availability": "",
       "image": "assets/products/sams/sams-024-diet-coke.webp",
@@ -586,9 +586,9 @@
       "individualSize": "16.9 fl. oz.",
       "productNumber": "13879911360",
       "price": 15.98,
-      "priceDisplay": "$15.98 sale",
+      "priceDisplay": "$15.98 (historical)",
       "priceAsOf": "2026-09-21",
-      "priceNote": "Was $22.14 | Sale ends Oct 4, 2026",
+      "priceNote": "Historical promotional price; current supplier price not verified.",
       "sourceNote": "",
       "availability": "Listed out of stock",
       "image": "assets/products/sams/sams-025-sprite-lemon-lime.webp",
@@ -615,7 +615,7 @@
       "sourceNote": "",
       "availability": "",
       "image": "assets/products/sams/sams-026-coca-cola-original.webp",
-      "active": true,
+      "active": false,
       "displayOrder": 26
     },
     {
@@ -625,7 +625,7 @@
       "priceNote": "",
       "sourceNote": "",
       "availability": "",
-      "active": true,
+      "active": false,
       "id": "sams-123",
       "category": "Soda",
       "sourceCategory": "Soda",
@@ -661,7 +661,7 @@
       "sourceNote": "",
       "availability": "",
       "image": "assets/products/sams/sams-027-diet-coke.webp",
-      "active": true,
+      "active": false,
       "displayOrder": 28
     },
     {
@@ -684,7 +684,7 @@
       "sourceNote": "",
       "availability": "",
       "image": "assets/products/sams/sams-028-sprite-lemon-lime.webp",
-      "active": true,
+      "active": false,
       "displayOrder": 29
     },
     {
@@ -776,7 +776,7 @@
       "sourceNote": "",
       "availability": "",
       "image": "assets/products/sams/sams-032-coca-cola-original-mini-cans.webp",
-      "active": true,
+      "active": false,
       "displayOrder": 33
     },
     {
@@ -786,7 +786,7 @@
       "priceNote": "",
       "sourceNote": "",
       "availability": "",
-      "active": true,
+      "active": false,
       "id": "sams-118",
       "category": "Soda",
       "sourceCategory": "Soda",
@@ -809,7 +809,7 @@
       "priceNote": "",
       "sourceNote": "",
       "availability": "",
-      "active": true,
+      "active": false,
       "id": "sams-117",
       "category": "Soda",
       "sourceCategory": "Soda",
@@ -832,7 +832,7 @@
       "priceNote": "",
       "sourceNote": "",
       "availability": "",
-      "active": true,
+      "active": false,
       "id": "sams-121",
       "category": "Soda",
       "sourceCategory": "Soda",
@@ -868,7 +868,7 @@
       "sourceNote": "",
       "availability": "",
       "image": "assets/products/walmart/walmart-016-coca-cola-zero-sugar.webp",
-      "active": true,
+      "active": false,
       "displayOrder": 37
     },
     {
@@ -891,7 +891,7 @@
       "sourceNote": "",
       "availability": "",
       "image": "assets/products/walmart/walmart-017-coca-cola-cherry.webp",
-      "active": true,
+      "active": false,
       "displayOrder": 38
     },
     {
@@ -914,7 +914,7 @@
       "sourceNote": "",
       "availability": "",
       "image": "assets/products/walmart/walmart-018-sprite-lemon-lime-caffeine-free.webp",
-      "active": true,
+      "active": false,
       "displayOrder": 39
     },
     {
@@ -937,7 +937,7 @@
       "sourceNote": "",
       "availability": "",
       "image": "assets/products/walmart/walmart-019-sprite-zero-sugar-lemon-lime-caffeine-free.webp",
-      "active": true,
+      "active": false,
       "displayOrder": 40
     },
     {
@@ -953,11 +953,11 @@
       "packCount": "24Pk",
       "individualSize": "16 fl. oz.",
       "productNumber": "",
-      "price": 42.48,
-      "priceDisplay": "$42.48",
-      "priceAsOf": "2026-09-21",
+      "price": 43.98,
+      "priceDisplay": "$43.98",
+      "priceAsOf": "2026-12-13",
       "priceNote": "",
-      "sourceNote": "",
+      "sourceNote": "Management-verified case price, Dec 13, 2026.",
       "availability": "",
       "image": "assets/products/sams/sams-033-monster-energy-original.webp",
       "active": true,
@@ -976,11 +976,11 @@
       "packCount": "24Pk",
       "individualSize": "16 fl. oz.",
       "productNumber": "7084700340",
-      "price": 37.98,
-      "priceDisplay": "$37.98 sale",
-      "priceAsOf": "2026-09-21",
-      "priceNote": "Was $42.48 | Sale ends Sep 23, 2026",
-      "sourceNote": "",
+      "price": 43.98,
+      "priceDisplay": "$43.98",
+      "priceAsOf": "2026-12-13",
+      "priceNote": "",
+      "sourceNote": "Management-verified case price, Dec 13, 2026.",
       "availability": "",
       "image": "assets/products/sams/sams-034-monster-energy-zero-sugar.webp",
       "active": true,
@@ -999,12 +999,12 @@
       "packCount": "24Pk",
       "individualSize": "16 fl. oz.",
       "productNumber": "7084781127",
-      "price": 37.98,
-      "priceDisplay": "$37.98 sale",
-      "priceAsOf": "2026-09-21",
-      "priceNote": "Was $42.48 | Sale ends Sep 23, 2026",
-      "sourceNote": "",
-      "availability": "Listed out of stock",
+      "price": 43.98,
+      "priceDisplay": "$43.98",
+      "priceAsOf": "2026-12-13",
+      "priceNote": "",
+      "sourceNote": "Management-verified case price, Dec 13, 2026.",
+      "availability": "Current availability unverified (previously listed out of stock)",
       "image": "assets/products/sams/sams-035-monster-energy-lo-carb.webp",
       "active": true,
       "displayOrder": 43
@@ -1022,11 +1022,11 @@
       "packCount": "24Pk",
       "individualSize": "16 fl. oz.",
       "productNumber": "19630567734",
-      "price": 37.98,
-      "priceDisplay": "$37.98 sale",
-      "priceAsOf": "2026-09-21",
-      "priceNote": "Was $42.48 | Sale ends Sep 23, 2026",
-      "sourceNote": "",
+      "price": 43.98,
+      "priceDisplay": "$43.98",
+      "priceAsOf": "2026-12-13",
+      "priceNote": "",
+      "sourceNote": "Management-verified case price, Dec 13, 2026.",
       "availability": "",
       "image": "assets/products/sams/sams-036-monster-energy-strawberry-shot.webp",
       "active": true,
@@ -1046,13 +1046,13 @@
       "individualSize": "16 fl. oz.",
       "productNumber": "19648005558",
       "price": 37.98,
-      "priceDisplay": "$37.98 sale",
+      "priceDisplay": "$37.98 (historical)",
       "priceAsOf": "2026-09-21",
-      "priceNote": "Was $42.48 | Sale ends Sep 23, 2026",
-      "sourceNote": "",
+      "priceNote": "Historical promotional price; current supplier price not verified.",
+      "sourceNote": "Temporarily disabled by management; current pricing or availability requires verification.",
       "availability": "",
       "image": "assets/products/sams/sams-037-monster-energy-zero-sugar-strawberry-shot.webp",
-      "active": true,
+      "active": false,
       "displayOrder": 45
     },
     {
@@ -1068,11 +1068,11 @@
       "packCount": "24Pk",
       "individualSize": "16 fl. oz.",
       "productNumber": "20161100267",
-      "price": 37.98,
-      "priceDisplay": "$37.98 sale",
-      "priceAsOf": "2026-09-21",
-      "priceNote": "Was $42.48 | Sale ends Sep 23, 2026",
-      "sourceNote": "",
+      "price": 42.48,
+      "priceDisplay": "$42.48",
+      "priceAsOf": "2026-12-13",
+      "priceNote": "",
+      "sourceNote": "Management-verified case price, Dec 13, 2026.",
       "availability": "",
       "image": "assets/products/sams/sams-038-monster-energy-zero-sugar-lando-norris.webp",
       "active": true,
@@ -1091,11 +1091,11 @@
       "packCount": "24Pk",
       "individualSize": "16 fl. oz.",
       "productNumber": "",
-      "price": 37.98,
-      "priceDisplay": "$37.98 sale",
-      "priceAsOf": "2026-09-21",
-      "priceNote": "Was $42.48 | Sale ends Sep 23, 2026",
-      "sourceNote": "",
+      "price": 43.98,
+      "priceDisplay": "$43.98",
+      "priceAsOf": "2026-12-13",
+      "priceNote": "",
+      "sourceNote": "Management-verified case price, Dec 13, 2026.",
       "availability": "",
       "image": "assets/products/sams/sams-039-monster-energy-zero-ultra.webp",
       "active": true,
@@ -1114,11 +1114,11 @@
       "packCount": "24Pk",
       "individualSize": "16 fl. oz.",
       "productNumber": "13736973703",
-      "price": 37.98,
-      "priceDisplay": "$37.98 sale",
-      "priceAsOf": "2026-09-21",
-      "priceNote": "Was $42.48 | Sale ends Sep 23, 2026",
-      "sourceNote": "",
+      "price": 43.98,
+      "priceDisplay": "$43.98",
+      "priceAsOf": "2026-12-13",
+      "priceNote": "",
+      "sourceNote": "Management-verified case price, Dec 13, 2026.",
       "availability": "",
       "image": "assets/products/sams/sams-040-monster-ultra-strawberry-dreams.webp",
       "active": true,
@@ -1137,11 +1137,11 @@
       "packCount": "24Pk",
       "individualSize": "16 fl. oz.",
       "productNumber": "13783915855",
-      "price": 37.98,
-      "priceDisplay": "$37.98 sale",
-      "priceAsOf": "2026-09-21",
-      "priceNote": "Was $42.48 | Sale ends Sep 23, 2026",
-      "sourceNote": "",
+      "price": 43.98,
+      "priceDisplay": "$43.98",
+      "priceAsOf": "2026-12-13",
+      "priceNote": "",
+      "sourceNote": "Management-verified case price, Dec 13, 2026.",
       "availability": "",
       "image": "assets/products/sams/sams-041-monster-ultra-violet-sugar-free.webp",
       "active": true,
@@ -1160,11 +1160,11 @@
       "packCount": "24Pk",
       "individualSize": "16 fl. oz.",
       "productNumber": "18982561773",
-      "price": 37.98,
-      "priceDisplay": "$37.98 sale",
-      "priceAsOf": "2026-09-21",
-      "priceNote": "Was $42.48 | Sale ends Sep 23, 2026",
-      "sourceNote": "",
+      "price": 43.98,
+      "priceDisplay": "$43.98",
+      "priceAsOf": "2026-12-13",
+      "priceNote": "",
+      "sourceNote": "Management-verified case price, Dec 13, 2026.",
       "availability": "",
       "image": "assets/products/sams/sams-042-monster-ultra-wild-passion-sugar-free.webp",
       "active": true,
@@ -1187,10 +1187,10 @@
       "priceDisplay": "$32.48",
       "priceAsOf": "2026-09-21",
       "priceNote": "",
-      "sourceNote": "",
+      "sourceNote": "Temporarily disabled by management; current pricing or availability requires verification.",
       "availability": "Listed out of stock",
       "image": "assets/products/sams/sams-043-monster-ultra-red-white-blue-razz-sugar-free.webp",
-      "active": true,
+      "active": false,
       "displayOrder": 51
     },
     {
@@ -1206,11 +1206,11 @@
       "packCount": "24Pk",
       "individualSize": "16 fl. oz.",
       "productNumber": "",
-      "price": 37.98,
-      "priceDisplay": "$37.98 sale",
-      "priceAsOf": "2026-09-21",
-      "priceNote": "Was $42.48 | Sale ends Sep 23, 2026",
-      "sourceNote": "Match the pictured variety assortment.",
+      "price": 43.98,
+      "priceDisplay": "$43.98",
+      "priceAsOf": "2026-12-13",
+      "priceNote": "",
+      "sourceNote": "Management-verified case price, Dec 13, 2026.",
       "availability": "",
       "image": "assets/products/sams/sams-044-monster-ultra-energy-drink-variety-pack.webp",
       "active": true,
@@ -1229,11 +1229,11 @@
       "packCount": "24Pk",
       "individualSize": "16 fl. oz.",
       "productNumber": "",
-      "price": 37.98,
-      "priceDisplay": "$37.98 sale",
-      "priceAsOf": "2026-09-21",
-      "priceNote": "Was $42.48 | Sale ends Sep 23, 2026",
-      "sourceNote": "Match the pictured variety assortment.",
+      "price": 43.98,
+      "priceDisplay": "$43.98",
+      "priceAsOf": "2026-12-13",
+      "priceNote": "",
+      "sourceNote": "Management-verified case price, Dec 13, 2026.",
       "availability": "",
       "image": "assets/products/sams/sams-045-monster-sugar-free-ultra-variety-pack.webp",
       "active": true,
@@ -1252,12 +1252,12 @@
       "packCount": "24Pk",
       "individualSize": "16 fl. oz.",
       "productNumber": "",
-      "price": 37.98,
-      "priceDisplay": "$37.98 sale",
-      "priceAsOf": "2026-09-21",
-      "priceNote": "Was $42.48 | Sale ends Sep 23, 2026",
-      "sourceNote": "Match the pictured variety assortment.",
-      "availability": "Listed out of stock",
+      "price": 43.98,
+      "priceDisplay": "$43.98",
+      "priceAsOf": "2026-12-13",
+      "priceNote": "",
+      "sourceNote": "Management-verified case price, Dec 13, 2026.",
+      "availability": "Current availability unverified (previously listed out of stock)",
       "image": "assets/products/sams/sams-046-monster-ultra-variety-pack.webp",
       "active": true,
       "displayOrder": 54
@@ -1275,12 +1275,12 @@
       "packCount": "24Pk",
       "individualSize": "16 fl. oz.",
       "productNumber": "",
-      "price": 37.98,
-      "priceDisplay": "$37.98 sale",
-      "priceAsOf": "2026-09-21",
-      "priceNote": "Was $42.48 | Sale ends Sep 23, 2026",
-      "sourceNote": "",
-      "availability": "Listed out of stock",
+      "price": 43.98,
+      "priceDisplay": "$43.98",
+      "priceAsOf": "2026-12-13",
+      "priceNote": "",
+      "sourceNote": "Management-verified case price, Dec 13, 2026.",
+      "availability": "Current availability unverified (previously listed out of stock)",
       "image": "assets/products/sams/sams-047-monster-juice-bad-apple.webp",
       "active": true,
       "displayOrder": 55
@@ -1298,11 +1298,11 @@
       "packCount": "24Pk",
       "individualSize": "16 fl. oz.",
       "productNumber": "13755465511",
-      "price": 37.98,
-      "priceDisplay": "$37.98 sale",
-      "priceAsOf": "2026-09-21",
-      "priceNote": "Was $42.48 | Sale ends Sep 23, 2026",
-      "sourceNote": "",
+      "price": 43.98,
+      "priceDisplay": "$43.98",
+      "priceAsOf": "2026-12-13",
+      "priceNote": "",
+      "sourceNote": "Management-verified case price, Dec 13, 2026.",
       "availability": "",
       "image": "assets/products/sams/sams-048-monster-juice-mango-loco.webp",
       "active": true,
@@ -1322,13 +1322,13 @@
       "individualSize": "16 fl. oz.",
       "productNumber": "20180610920",
       "price": 37.98,
-      "priceDisplay": "$37.98 sale",
+      "priceDisplay": "$37.98 (historical)",
       "priceAsOf": "2026-09-21",
-      "priceNote": "Was $42.48 | Sale ends Sep 23, 2026",
-      "sourceNote": "",
+      "priceNote": "Historical promotional price; current supplier price not verified.",
+      "sourceNote": "Temporarily disabled by management; current pricing or availability requires verification.",
       "availability": "Listed out of stock",
       "image": "assets/products/sams/sams-049-monster-juice-strawberry-lemonade.webp",
-      "active": true,
+      "active": false,
       "displayOrder": 57
     },
     {
@@ -1344,12 +1344,12 @@
       "packCount": "24Pk",
       "individualSize": "16 fl. oz.",
       "productNumber": "19014356617",
-      "price": 37.98,
-      "priceDisplay": "$37.98 sale",
-      "priceAsOf": "2026-09-21",
-      "priceNote": "Was $42.48 | Sale ends Sep 23, 2026",
-      "sourceNote": "",
-      "availability": "Listed out of stock",
+      "price": 43.98,
+      "priceDisplay": "$43.98",
+      "priceAsOf": "2026-12-13",
+      "priceNote": "",
+      "sourceNote": "Management-verified case price, Dec 13, 2026.",
+      "availability": "Current availability unverified (previously listed out of stock)",
       "image": "assets/products/sams/sams-050-monster-juice-voodoo-grape.webp",
       "active": true,
       "displayOrder": 58
@@ -1367,12 +1367,12 @@
       "packCount": "24Pk",
       "individualSize": "15.5 fl. oz.",
       "productNumber": "20149300695",
-      "price": 37.98,
-      "priceDisplay": "$37.98 sale",
-      "priceAsOf": "2026-09-21",
-      "priceNote": "Was $42.48 | Sale ends Sep 23, 2026",
-      "sourceNote": "",
-      "availability": "Listed out of stock",
+      "price": 43.98,
+      "priceDisplay": "$43.98",
+      "priceAsOf": "2026-12-13",
+      "priceNote": "",
+      "sourceNote": "Management-verified case price, Dec 13, 2026.",
+      "availability": "Current availability unverified (previously listed out of stock)",
       "image": "assets/products/sams/sams-051-monster-rehab-tea-lemonade.webp",
       "active": true,
       "displayOrder": 59
@@ -1397,7 +1397,7 @@
       "sourceNote": "",
       "availability": "",
       "image": "assets/products/sams/sams-052-monster-mega-can-original.webp",
-      "active": true,
+      "active": false,
       "displayOrder": 60
     },
     {
@@ -1420,7 +1420,7 @@
       "sourceNote": "",
       "availability": "",
       "image": "assets/products/sams/sams-053-monster-mega-can-zero-ultra.webp",
-      "active": true,
+      "active": false,
       "displayOrder": 61
     },
     {
@@ -1429,18 +1429,18 @@
       "retailerKey": "sams",
       "category": "Energy drinks",
       "sourceCategory": "Energy drinks",
-      "subcategory": "Monster - Mega Cans & Java",
+      "subcategory": "Monster - Java",
       "brand": "Monster",
       "productName": "Monster Java Variety Pack",
-      "variety": "Variety Pack",
+      "variety": "Mean Bean / Loca Moca",
       "packCount": "12Pk",
       "individualSize": "15 fl. oz.",
       "productNumber": "",
-      "price": 25.98,
-      "priceDisplay": "$25.98",
-      "priceAsOf": "2026-09-21",
+      "price": 26.98,
+      "priceDisplay": "$26.98",
+      "priceAsOf": "2026-12-13",
       "priceNote": "",
-      "sourceNote": "",
+      "sourceNote": "Management-verified case price, Dec 13, 2026.",
       "availability": "",
       "image": "assets/products/sams/sams-054-monster-java-variety-pack.webp",
       "active": true,
@@ -1742,7 +1742,7 @@
       "sourceNote": "",
       "availability": "",
       "image": "assets/products/sams/sams-064-glaceau-vitaminwater-variety-pack.webp",
-      "active": true,
+      "active": false,
       "displayOrder": 75
     },
     {
@@ -1765,7 +1765,7 @@
       "sourceNote": "",
       "availability": "",
       "image": "assets/products/sams/sams-065-glaceau-vitaminwater-variety-pack.webp",
-      "active": true,
+      "active": false,
       "displayOrder": 76
     },
     {
@@ -4081,14 +4081,14 @@
       "packCount": "12Pk",
       "individualSize": "12 fl. oz.",
       "productNumber": "12166733",
-      "price": 7.12,
-      "priceDisplay": "$7.12",
-      "priceAsOf": "2026-10-06",
-      "priceNote": "",
-      "sourceNote": "Walmart Business listing supplied 2026-10-06",
+      "price": 8.42,
+      "priceDisplay": "$8.42",
+      "priceAsOf": "2026-12-13",
+      "priceNote": "Management-authorized promotions only; maximum $7.49 per pack.",
+      "sourceNote": "Management-observed Walmart price, Dec 13, 2026. Disabled for regular ordering.",
       "availability": "",
       "image": "assets/products/walmart/walmart-041-coca-cola-original-12pk.jpg",
-      "active": true,
+      "active": false,
       "displayOrder": 177
     },
     {
@@ -4104,14 +4104,14 @@
       "packCount": "12Pk",
       "individualSize": "12 fl. oz.",
       "productNumber": "10291651",
-      "price": 7.12,
-      "priceDisplay": "$7.12",
-      "priceAsOf": "2026-10-06",
-      "priceNote": "",
-      "sourceNote": "Walmart Business listing supplied 2026-10-06",
+      "price": 8.42,
+      "priceDisplay": "$8.42",
+      "priceAsOf": "2026-12-13",
+      "priceNote": "Management-authorized promotions only; maximum $7.49 per pack.",
+      "sourceNote": "Management-observed Walmart price, Dec 13, 2026. Disabled for regular ordering.",
       "availability": "",
       "image": "assets/products/walmart/walmart-042-coca-cola-zero-sugar-12pk.jpg",
-      "active": true,
+      "active": false,
       "displayOrder": 178
     },
     {
@@ -4134,7 +4134,7 @@
       "sourceNote": "Walmart Business listing supplied 2026-10-06",
       "availability": "",
       "image": "assets/products/walmart/walmart-043-diet-coke-12pk.jpg",
-      "active": true,
+      "active": false,
       "displayOrder": 179
     },
     {
@@ -4157,7 +4157,7 @@
       "sourceNote": "Walmart Business listing supplied 2026-10-06",
       "availability": "",
       "image": "assets/products/walmart/walmart-044-coca-cola-vanilla-12pk.jpg",
-      "active": true,
+      "active": false,
       "displayOrder": 180
     },
     {
@@ -4180,7 +4180,7 @@
       "sourceNote": "Walmart Business listing supplied 2026-10-06",
       "availability": "",
       "image": "assets/products/walmart/walmart-045-coca-cola-cherry-float-12pk.jpg",
-      "active": true,
+      "active": false,
       "displayOrder": 181
     },
     {
@@ -4203,7 +4203,7 @@
       "sourceNote": "Walmart Business listing supplied 2026-10-06",
       "availability": "",
       "image": "assets/products/walmart/walmart-046-coca-cola-caffeine-free-12pk.jpg",
-      "active": true,
+      "active": false,
       "displayOrder": 182
     },
     {
@@ -4226,7 +4226,7 @@
       "sourceNote": "Walmart Business listing supplied 2026-10-06",
       "availability": "",
       "image": "assets/products/walmart/walmart-047-coca-cola-cherry-12pk.jpg",
-      "active": true,
+      "active": false,
       "displayOrder": 183
     },
     {
@@ -4249,7 +4249,7 @@
       "sourceNote": "Walmart Business listing supplied 2026-10-06",
       "availability": "",
       "image": "assets/products/walmart/walmart-048-coca-cola-zero-sugar-cherry-12pk.jpg",
-      "active": true,
+      "active": false,
       "displayOrder": 184
     },
     {
@@ -4272,7 +4272,7 @@
       "sourceNote": "Walmart Business listing supplied 2026-10-06",
       "availability": "",
       "image": "assets/products/walmart/walmart-049-diet-coke-caffeine-free-12pk.jpg",
-      "active": true,
+      "active": false,
       "displayOrder": 185
     },
     {
@@ -4295,7 +4295,7 @@
       "sourceNote": "Walmart Business listing supplied 2026-10-06",
       "availability": "",
       "image": "assets/products/walmart/walmart-050-coca-cola-zero-sugar-cherry-float-12pk.jpg",
-      "active": true,
+      "active": false,
       "displayOrder": 186
     },
     {
@@ -4318,7 +4318,7 @@
       "sourceNote": "Walmart Business listing supplied 2026-10-06",
       "availability": "",
       "image": "assets/products/walmart/walmart-051-coca-cola-original-24pk.jpg",
-      "active": true,
+      "active": false,
       "displayOrder": 187
     },
     {
@@ -4341,7 +4341,7 @@
       "sourceNote": "Walmart Business listing supplied 2026-10-06",
       "availability": "",
       "image": "assets/products/walmart/walmart-052-coca-cola-zero-sugar-24pk.jpg",
-      "active": true,
+      "active": false,
       "displayOrder": 188
     },
     {
@@ -4364,7 +4364,7 @@
       "sourceNote": "Walmart Business listing supplied 2026-10-06",
       "availability": "",
       "image": "assets/products/walmart/walmart-053-diet-coke-24pk.jpg",
-      "active": true,
+      "active": false,
       "displayOrder": 189
     },
     {
@@ -4387,7 +4387,7 @@
       "sourceNote": "Walmart Business listing supplied 2026-10-06",
       "availability": "",
       "image": "assets/products/walmart/walmart-054-sprite-lemon-lime-caffeine-free-12pk.jpg",
-      "active": true,
+      "active": false,
       "displayOrder": 190
     },
     {
@@ -4410,7 +4410,7 @@
       "sourceNote": "Walmart Business listing supplied 2026-10-06",
       "availability": "",
       "image": "assets/products/walmart/walmart-055-sprite-chill-cherry-lime-caffeine-free-12pk.jpg",
-      "active": true,
+      "active": false,
       "displayOrder": 191
     },
     {
@@ -4433,7 +4433,7 @@
       "sourceNote": "Walmart Business listing supplied 2026-10-06",
       "availability": "",
       "image": "assets/products/walmart/walmart-056-sprite-zero-sugar-chill-cherry-lime-caffeine-free-12pk.jpg",
-      "active": true,
+      "active": false,
       "displayOrder": 192
     },
     {
@@ -4456,7 +4456,7 @@
       "sourceNote": "Walmart Business listing supplied 2026-10-06",
       "availability": "",
       "image": "assets/products/walmart/walmart-057-sprite-zero-sugar-lemon-lime-caffeine-free-12pk.jpg",
-      "active": true,
+      "active": false,
       "displayOrder": 193
     },
     {
@@ -4479,7 +4479,7 @@
       "sourceNote": "Walmart Business listing supplied 2026-10-06",
       "availability": "",
       "image": "assets/products/walmart/walmart-058-sprite-lemon-lime-caffeine-free-24pk.jpg",
-      "active": true,
+      "active": false,
       "displayOrder": 194
     },
     {
@@ -4709,7 +4709,7 @@
       "sourceNote": "Walmart Business listing supplied 2026-10-06",
       "availability": "",
       "image": "assets/products/walmart/walmart-068-mello-yello-citrus-12pk.jpg",
-      "active": true,
+      "active": false,
       "displayOrder": 204
     },
     {
@@ -4732,7 +4732,7 @@
       "sourceNote": "Walmart Business listing supplied 2026-10-06",
       "availability": "",
       "image": "assets/products/walmart/walmart-069-barq-s-root-beer-12pk.jpg",
-      "active": true,
+      "active": false,
       "displayOrder": 205
     },
     {
@@ -4755,7 +4755,7 @@
       "sourceNote": "Walmart Business listing supplied 2026-10-06",
       "availability": "",
       "image": "assets/products/walmart/walmart-070-barq-s-zero-sugar-root-beer-12pk.jpg",
-      "active": true,
+      "active": false,
       "displayOrder": 206
     },
     {
@@ -4778,7 +4778,7 @@
       "sourceNote": "Walmart Business listing supplied 2026-10-06",
       "availability": "",
       "image": "assets/products/walmart/walmart-071-barq-s-red-creme-soda-12pk.jpg",
-      "active": true,
+      "active": false,
       "displayOrder": 207
     },
     {
@@ -4801,7 +4801,7 @@
       "sourceNote": "Walmart Business listing supplied 2026-10-06",
       "availability": "",
       "image": "assets/products/walmart/walmart-072-fanta-strawberry-12pk.jpg",
-      "active": true,
+      "active": false,
       "displayOrder": 208
     },
     {
@@ -4824,7 +4824,7 @@
       "sourceNote": "Walmart Business listing supplied 2026-10-06",
       "availability": "",
       "image": "assets/products/walmart/walmart-073-fanta-orange-12pk.jpg",
-      "active": true,
+      "active": false,
       "displayOrder": 209
     },
     {
@@ -4847,7 +4847,7 @@
       "sourceNote": "Walmart Business listing supplied 2026-10-06",
       "availability": "",
       "image": "assets/products/walmart/walmart-074-fanta-pineapple-12pk.jpg",
-      "active": true,
+      "active": false,
       "displayOrder": 210
     },
     {
@@ -4870,7 +4870,7 @@
       "sourceNote": "Walmart Business listing supplied 2026-10-06",
       "availability": "",
       "image": "assets/products/walmart/walmart-075-fanta-grape-12pk.jpg",
-      "active": true,
+      "active": false,
       "displayOrder": 211
     },
     {
@@ -4893,7 +4893,7 @@
       "sourceNote": "Walmart Business listing supplied 2026-10-06",
       "availability": "",
       "image": "assets/products/walmart/walmart-076-fanta-zero-sugar-orange-12pk.jpg",
-      "active": true,
+      "active": false,
       "displayOrder": 212
     },
     {
@@ -4916,7 +4916,7 @@
       "sourceNote": "Walmart Business listing supplied 2026-10-06",
       "availability": "",
       "image": "assets/products/walmart/walmart-077-mr-pibb-cherry-12pk.jpg",
-      "active": true,
+      "active": false,
       "displayOrder": 213
     },
     {
@@ -5238,7 +5238,7 @@
       "sourceNote": "Walmart listing supplied 2026-10-17",
       "availability": "",
       "image": "assets/products/walmart/walmart-091-sprite-lemon-lime-caffeine-free-2l.jpg",
-      "active": true,
+      "active": false,
       "displayOrder": 227
     },
     {
@@ -5284,7 +5284,7 @@
       "sourceNote": "Walmart listing supplied 2026-10-17",
       "availability": "",
       "image": "assets/products/walmart/walmart-093-barq-s-root-beer-2l.jpg",
-      "active": true,
+      "active": false,
       "displayOrder": 229
     },
     {
@@ -5300,14 +5300,14 @@
       "packCount": "1 Bottle",
       "individualSize": "2 L",
       "productNumber": "15610624",
-      "price": 2.47,
-      "priceDisplay": "$2.47",
-      "priceAsOf": "2026-10-17",
-      "priceNote": "",
-      "sourceNote": "Walmart listing supplied 2026-10-17",
+      "price": 1.97,
+      "priceDisplay": "$1.97",
+      "priceAsOf": "2026-12-13",
+      "priceNote": "Management-authorized promotions only; maximum $1.99 per bottle.",
+      "sourceNote": "Management-observed Walmart price, Dec 13, 2026. Disabled for regular ordering.",
       "availability": "",
       "image": "assets/products/walmart/walmart-094-diet-coke-2l.jpg",
-      "active": true,
+      "active": false,
       "displayOrder": 230
     },
     {
@@ -5376,7 +5376,7 @@
       "sourceNote": "Walmart listing supplied 2026-10-17",
       "availability": "",
       "image": "assets/products/walmart/walmart-097-fanta-pineapple-2l.jpg",
-      "active": true,
+      "active": false,
       "displayOrder": 233
     },
     {
@@ -5399,7 +5399,7 @@
       "sourceNote": "Walmart listing supplied 2026-10-17",
       "availability": "",
       "image": "assets/products/walmart/walmart-098-coca-cola-zero-sugar-2l.jpg",
-      "active": true,
+      "active": false,
       "displayOrder": 234
     },
     {
@@ -5491,7 +5491,7 @@
       "sourceNote": "Walmart listing supplied 2026-10-17",
       "availability": "",
       "image": "assets/products/walmart/walmart-102-sprite-winter-spiced-cranberry-caffeine-free-2l.jpg",
-      "active": true,
+      "active": false,
       "displayOrder": 238
     },
     {
@@ -5514,7 +5514,7 @@
       "sourceNote": "Walmart listing supplied 2026-10-17",
       "availability": "",
       "image": "assets/products/walmart/walmart-103-sprite-winter-spiced-cranberry-zero-sugar-2l.jpg",
-      "active": true,
+      "active": false,
       "displayOrder": 239
     },
     {
@@ -5583,7 +5583,7 @@
       "sourceNote": "Walmart listing supplied 2026-10-17",
       "availability": "",
       "image": "assets/products/walmart/walmart-106-sprite-zero-sugar-lemon-lime-caffeine-free-2l.jpg",
-      "active": true,
+      "active": false,
       "displayOrder": 242
     },
     {
@@ -5744,7 +5744,7 @@
       "sourceNote": "Walmart listing supplied 2026-10-17",
       "availability": "",
       "image": "assets/products/walmart/walmart-113-diet-coke-caffeine-free-2l.jpg",
-      "active": true,
+      "active": false,
       "displayOrder": 249
     },
     {
@@ -5767,7 +5767,7 @@
       "sourceNote": "Walmart listing supplied 2026-10-19",
       "availability": "",
       "image": "assets/products/walmart/walmart-114-monster-energy-juice-monster-pacific-punch-energy-drink-15pk.png",
-      "active": true,
+      "active": false,
       "displayOrder": 250
     },
     {
@@ -5790,7 +5790,7 @@
       "sourceNote": "Walmart listing supplied 2026-10-19",
       "availability": "",
       "image": "assets/products/walmart/walmart-115-monster-energy-juice-monster-pipeline-punch-energy-drink-15pk.jpg",
-      "active": true,
+      "active": false,
       "displayOrder": 251
     },
     {
@@ -5813,7 +5813,7 @@
       "sourceNote": "Walmart listing supplied 2026-10-19",
       "availability": "",
       "image": "assets/products/walmart/walmart-116-monster-energy-orange-dreamsicle-15pk.png",
-      "active": true,
+      "active": false,
       "displayOrder": 252
     },
     {
@@ -5836,7 +5836,7 @@
       "sourceNote": "Walmart listing supplied 2026-10-19",
       "availability": "",
       "image": "assets/products/walmart/walmart-117-monster-rehab-green-tea-energy-drink-15pk.png",
-      "active": true,
+      "active": false,
       "displayOrder": 253
     },
     {
@@ -5859,7 +5859,7 @@
       "sourceNote": "Walmart listing supplied 2026-10-19",
       "availability": "",
       "image": "assets/products/walmart/walmart-118-monster-rehab-peach-tea-energy-drink-zero-sugar-15pk.jpg",
-      "active": true,
+      "active": false,
       "displayOrder": 254
     },
     {
@@ -5882,7 +5882,7 @@
       "sourceNote": "Walmart listing supplied 2026-10-19",
       "availability": "",
       "image": "assets/products/walmart/walmart-119-juice-monster-viking-berry-15pk.png",
-      "active": true,
+      "active": false,
       "displayOrder": 255
     },
     {
@@ -5905,7 +5905,7 @@
       "sourceNote": "Walmart listing supplied 2026-10-19",
       "availability": "",
       "image": "assets/products/walmart/walmart-120-monster-energy-ultra-peachy-keen-zero-sugar-15pk.jpg",
-      "active": true,
+      "active": false,
       "displayOrder": 256
     },
     {
@@ -5928,7 +5928,7 @@
       "sourceNote": "Walmart listing supplied 2026-10-19",
       "availability": "",
       "image": "assets/products/walmart/walmart-121-monster-energy-ultra-paradise-zero-sugar-15pk.jpg",
-      "active": true,
+      "active": false,
       "displayOrder": 257
     },
     {
@@ -5951,7 +5951,7 @@
       "sourceNote": "Walmart listing supplied 2026-10-19",
       "availability": "",
       "image": "assets/products/walmart/walmart-122-monster-energy-ultra-red-zero-sugar-15pk.jpg",
-      "active": true,
+      "active": false,
       "displayOrder": 258
     },
     {
@@ -5974,7 +5974,7 @@
       "sourceNote": "Walmart listing supplied 2026-10-19",
       "availability": "",
       "image": "assets/products/walmart/walmart-123-monster-energy-ultra-blue-hawaiian-zero-sugar-15pk.png",
-      "active": true,
+      "active": false,
       "displayOrder": 259
     },
     {
@@ -5997,7 +5997,7 @@
       "sourceNote": "Walmart listing supplied 2026-10-19",
       "availability": "",
       "image": "assets/products/walmart/walmart-124-monster-energy-ultra-violet-zero-sugar-15pk.jpg",
-      "active": true,
+      "active": false,
       "displayOrder": 260
     },
     {
@@ -7347,11 +7347,11 @@
       "packCount": "24Pk",
       "individualSize": "16 fl. oz.",
       "productNumber": "990420242",
-      "price": 37.12,
-      "priceDisplay": "$37.12 sale",
-      "priceAsOf": "2026-11-04",
-      "priceNote": "Was $41.12 | Instant Savings $4 off | Ends Nov 4, 2026",
-      "sourceNote": "Sam's Club listing supplied 2026-11-04",
+      "price": 41.12,
+      "priceDisplay": "$41.12",
+      "priceAsOf": "2026-12-13",
+      "priceNote": "",
+      "sourceNote": "Management-verified case price, Dec 13, 2026. Blue variety pack.",
       "availability": "",
       "image": "assets/products/sams/sams-146-reign-total-body-fuel-variety-pack-sour-gummy-worm-orange-dreamsicle-white-haze.webp",
       "active": true,
@@ -7372,9 +7372,9 @@
       "productNumber": "",
       "price": 38.98,
       "priceDisplay": "$38.98",
-      "priceAsOf": "2026-11-04",
+      "priceAsOf": "2026-12-13",
       "priceNote": "",
-      "sourceNote": "Sam's Club listing supplied 2026-11-04",
+      "sourceNote": "Management-verified case price, Dec 13, 2026. Orange variety pack.",
       "availability": "",
       "image": "assets/products/sams/sams-147-reign-total-body-fuel-variety-pack-white-gummy-bear-orange-dreamsicle-watermelon-sour-gummy.webp",
       "active": true,
@@ -7417,13 +7417,13 @@
       "individualSize": "2 L",
       "productNumber": "",
       "price": 1.97,
-      "priceDisplay": "$1.97 rollback",
-      "priceAsOf": "2026-11-12",
-      "priceNote": "Was $2.47 | Rollback (end date not provided)",
-      "sourceNote": "Walmart listing supplied 2026-11-12",
+      "priceDisplay": "$1.97",
+      "priceAsOf": "2026-12-13",
+      "priceNote": "Management-authorized promotions only; maximum $1.99 per bottle.",
+      "sourceNote": "Management-observed Walmart price, Dec 13, 2026. Disabled for regular ordering.",
       "availability": "",
       "image": "assets/products/walmart/walmart-161-coca-cola-original-2l.webp",
-      "active": true,
+      "active": false,
       "displayOrder": 322
     },
     {

@@ -1,5 +1,5 @@
 {
-  "version": "2026-12-05-gorby-sams-5-hour-energy",
+  "version": "2026-12-13-gorby-french-onion-dips",
   "priceDisclaimer": "Prices are reference prices recorded on the dates shown in the catalog and may change.",
   "categories": [
     "Water",
@@ -8207,6 +8207,52 @@
       "image": "https://i5.samsclubimages.com/asr/d19353f7-1e22-44d8-8988-12b2714406c8.a84fb996148cd5749e551fc3430b77cb.jpeg?odnHeight=576&odnWidth=576&odnBg=FFFFFF",
       "active": true,
       "displayOrder": 356
+    },
+    {
+      "id": "aldi-016",
+      "retailer": "Aldi",
+      "retailerKey": "aldi",
+      "category": "Milk & refrigerated",
+      "sourceCategory": "Milk & refrigerated",
+      "subcategory": "Refrigerated dips",
+      "brand": "Friendly Farms",
+      "productName": "Friendly Farms French Onion Dip",
+      "variety": "French Onion",
+      "packCount": "1 tub",
+      "individualSize": "16 oz.",
+      "productNumber": "",
+      "price": 2.19,
+      "priceDisplay": "$2.19",
+      "priceAsOf": "2026-12-13",
+      "priceNote": "",
+      "sourceNote": "Aldi listing supplied 2026-12-13",
+      "availability": "",
+      "image": "assets/products/aldi/aldi-016-friendly-farms-french-onion-dip.webp",
+      "active": true,
+      "displayOrder": 357
+    },
+    {
+      "id": "walmart-164",
+      "retailer": "Walmart",
+      "retailerKey": "walmart",
+      "category": "Milk & refrigerated",
+      "sourceCategory": "Milk & refrigerated",
+      "subcategory": "Refrigerated dips",
+      "brand": "Dean's",
+      "productName": "Dean's French Onion Dip",
+      "variety": "French Onion",
+      "packCount": "1 tub",
+      "individualSize": "16 oz.",
+      "productNumber": "",
+      "price": 2.62,
+      "priceDisplay": "$2.62",
+      "priceAsOf": "2026-12-13",
+      "priceNote": "",
+      "sourceNote": "Walmart listing supplied 2026-12-13",
+      "availability": "",
+      "image": "https://i5.walmartimages.com/seo/Dean-s-French-Onion-Dip-16-oz-Refrigerated-Dairy-Dip_27995713-7144-4198-889d-974e34aee532.f07acda5511722f423c4121a1f1d5331.png?odnHeight=580&odnWidth=580&odnBg=FFFFFF",
+      "active": true,
+      "displayOrder": 358
     }
   ]
 }

@@ -1,5 +1,5 @@
 {
-  "version": "2026-12-13-gorby-french-onion-dips",
+  "version": "2026-12-13-gorby-sams-catering-tray",
   "priceDisclaimer": "Prices are reference prices recorded on the dates shown in the catalog and may change.",
   "categories": [
     "Water",
@@ -8253,6 +8253,29 @@
       "image": "https://i5.walmartimages.com/seo/Dean-s-French-Onion-Dip-16-oz-Refrigerated-Dairy-Dip_27995713-7144-4198-889d-974e34aee532.f07acda5511722f423c4121a1f1d5331.png?odnHeight=580&odnWidth=580&odnBg=FFFFFF",
       "active": true,
       "displayOrder": 358
+    },
+    {
+      "id": "sams-181",
+      "retailer": "Sam's Club",
+      "retailerKey": "sams",
+      "category": "Paper products",
+      "sourceCategory": "Paper products",
+      "subcategory": "Food-service disposables",
+      "brand": "Member's Mark",
+      "productName": "Member's Mark 16\" Catering Tray with Covers",
+      "variety": "",
+      "packCount": "5 ct.",
+      "individualSize": "16 in.",
+      "productNumber": "",
+      "price": 15.48,
+      "priceDisplay": "$15.48",
+      "priceAsOf": "2026-12-13",
+      "priceNote": "",
+      "sourceNote": "Sam's Club listing supplied 2026-12-13",
+      "availability": "",
+      "image": "https://i5.samsclubimages.com/asr/b473aa4e-667b-4237-9369-21e1b1c8e02f.1f0fe86445e2737a9bed4b27f7fdd1cf.jpeg?odnHeight=576&odnWidth=576&odnBg=FFFFFF",
+      "active": true,
+      "displayOrder": 359
     }
   ]
 }
